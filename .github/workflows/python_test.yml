@@ -18,4 +18,4 @@ jobs:
         python-version: 3.8
     - name: Run tests
       run: |
-        pytthon -m unittest test_main.py -v
+        python -m unittest test_main.py -v
